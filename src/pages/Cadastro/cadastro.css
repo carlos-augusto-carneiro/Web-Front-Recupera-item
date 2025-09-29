@@ -32,10 +32,10 @@
     margin-bottom: 1.5rem;
   }
 
-  .form-group label {
+  .cadastro-container .form-group label {
     display: block;
     font-size: 1rem;
-    color: #1877f2;
+    color: #ffffff;
     margin-bottom: 0.5rem;
   }
 
@@ -61,9 +61,9 @@
     width: 100%;
     padding: 0.75rem;
     background: linear-gradient(90deg, #1877f2, #6200ff);
-    color: #121212;
+    color: #ffffff;
     border: none;
-    border-radius: 4px;
+    border-radius: 8px;
     font-size: 1.1rem;
     font-weight: bold;
     cursor: pointer;
@@ -80,7 +80,7 @@
   }
 
   .cadastro-container a {
-    color: #03dac6;
+    color: #1877f2;
     text-decoration: none;
     font-weight: bold;
   }
